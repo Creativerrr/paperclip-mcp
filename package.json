@@ -1,0 +1,1 @@
+{"name":"paperclip-mcp","version":"1.0.0","description":"MCP server for full Paperclip dashboard control","type":"module","main":"index.js","bin":{"paperclip-mcp":"./index.js"},"scripts":{"start":"node index.js"},"dependencies":{"@modelcontextprotocol/sdk":"^1.10.2"},"license":"MIT","engines":{"node":">=18"}}
